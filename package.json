@@ -1,7 +1,7 @@
 {
   "name": "hearts",
   "version": "1.0.0",
-  "description": "",
+  "description": "Real-time multiplayer Hearts card game",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
@@ -11,8 +11,8 @@
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "mahbelgie24-cloud",
+  "license": "MIT",
   "dependencies": {
     "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
