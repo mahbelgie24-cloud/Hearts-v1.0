@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+hearts-ui/node_modules/
+
+# Environment secrets — NEVER commit these
+.env
+.env.production
+.env.local
+
+# Build outputs
+hearts-ui/dist/
+hearts-ui/build/
+
+# Test coverage
+coverage/
+hearts-ui/coverage/
+
+# Playwright artifacts
+hearts-ui/test-results/
+hearts-ui/playwright-report/
+screenshots/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
